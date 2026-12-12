@@ -1,0 +1,74 @@
+name: Competitive proposal
+description: Discuss changes to rating, ranking, eligibility, verification or competition rules.
+title: '[Competitive]: '
+labels:
+  - competitive
+body:
+  - type: markdown
+    attributes:
+      value: 'This form is for public policy proposals, not accusations against individual players or score
+        appeals. Raise those privately with the appropriate moderators.
+
+
+        Issues are public. Do not include credentials, private messages, personal data or proprietary game
+        files.'
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Competitive area
+      options:
+        - Performance rating / difficulty
+        - Overall player rating
+        - Skill divisions / specialized rankings
+        - Activity / legacy rankings
+        - Score eligibility / device fairness
+        - Verification / evidence rules
+        - Weekly or seasonal events
+        - Championship format / qualification
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What issue exists with the current or planned competitive system?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed rule or system
+      description: State the proposed change precisely, including formulas or eligibility rules if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Fairness and impact
+      description: Consider casual and elite players, different devices, game versions, mods and historical
+        performances.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples and supporting data
+      description: Provide sample scenarios, calculations, comparative scores or relevant research.
+  - type: textarea
+    id: risks
+    attributes:
+      label: Trade-offs and potential exploits
+      description: How might the proposal be abused, and who could be disadvantaged?
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation and rollout
+      description: Describe testing, community feedback, transition rules and how success would be measured.
+  - type: textarea
+    id: references
+    attributes:
+      label: Additional context and references
+      description: Link related issues, discussions, documentation or other relevant public sources.
