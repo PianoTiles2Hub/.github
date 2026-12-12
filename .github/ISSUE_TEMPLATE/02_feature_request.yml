@@ -1,0 +1,64 @@
+name: Feature request
+description: Suggest new functionality or improvements to the platform.
+title: '[Feature]: '
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: 'Focus on the problem and the value to players or contributors, not only the implementation.
+
+
+        Issues are public. Do not include credentials, private messages, personal data or proprietary game
+        files.'
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature area
+      options:
+        - Website / user experience
+        - Wiki / guides
+        - Calculators / analytics
+        - Profiles / submissions
+        - Rankings / competitions
+        - Research tools
+        - Discord assistant
+        - Developer experience
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: Who experiences this problem, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed feature
+      description: Describe the desired behavior and user experience.
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected benefit
+      description: Explain how this would help players, researchers or contributors.
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Success criteria
+      description: What would need to be true for the feature to be considered complete?
+      placeholder: '- [ ] …'
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and trade-offs
+      description: Other approaches, possible drawbacks or scope limitations.
+  - type: textarea
+    id: references
+    attributes:
+      label: Additional context and references
+      description: Link related issues, discussions, documentation or other relevant public sources.
