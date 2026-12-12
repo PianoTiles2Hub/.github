@@ -1,0 +1,105 @@
+name: Experimental results
+description: Submit reproducible gameplay measurements or technical experiment findings.
+title: '[Experiment]: '
+labels:
+  - experiment
+body:
+  - type: markdown
+    attributes:
+      value: 'Submit one coherent experiment or comparison. Use actual measurements, mark unknown values as
+        unknown, and provide evidence that you have permission to share.
+
+
+        Issues are public. Do not include credentials, private messages, personal data or proprietary game
+        files.'
+  - type: input
+    id: research_ref
+    attributes:
+      label: Research reference
+      description: Related research issue, protocol or experiment identifier.
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What was tested and why?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Game platform
+      options:
+        - Android
+        - iOS / iPadOS
+        - Multiple platforms
+        - Emulator
+        - Other / unknown
+    validations:
+      required: true
+  - type: textarea
+    id: device
+    attributes:
+      label: Device and environment
+      description: List each device, chipset if known, OS version, display resolution, configured refresh rate
+        and actual FPS if measured. Include power / thermal settings.
+    validations:
+      required: true
+  - type: textarea
+    id: game
+    attributes:
+      label: Game configuration
+      description: Exact game build, mod and version, song / chart ID, mode, score interval, loop / lap, revives
+        and settings as applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: recording
+    attributes:
+      label: Recording and timing method
+      description: Capture method, nominal FPS, actual frame timestamps if available, recording overhead and
+        normalization method.
+    validations:
+      required: true
+  - type: textarea
+    id: procedure
+    attributes:
+      label: Experimental procedure
+      description: Controls, variables changed, repetitions and measurement interval.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Raw or summarized results
+      description: Include units, sample sizes, predicted and measured values where applicable, and variability
+        / uncertainty.
+      placeholder: Condition | Trial | Score interval | Intended TPS | Measured TPS | Notes
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and reproducibility
+      description: Link original recordings, permitted datasets, analysis scripts or reproducible logs. Explain
+        if evidence is unavailable.
+    validations:
+      required: true
+  - type: textarea
+    id: interpretation
+    attributes:
+      label: Interpretation and limitations
+      description: Separate observations from conclusions and note possible confounders.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Contributor attribution
+      description: Optional public usernames or aliases of consenting contributors.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Submission confirmation
+      options:
+        - label: I have permission to share the linked evidence and have removed sensitive or proprietary material.
+          required: true
