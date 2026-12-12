@@ -1,0 +1,70 @@
+name: Technical task
+description: Define an implementation, maintenance, infrastructure or refactoring task.
+title: '[Task]: '
+labels:
+  - development
+body:
+  - type: markdown
+    attributes:
+      value: 'Intended for actionable technical work. Link any approved proposal or parent issue when relevant.
+
+
+        Issues are public. Do not include credentials, private messages, personal data or proprietary game
+        files.'
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Frontend
+        - Backend / API
+        - Database / migrations
+        - Game data pipeline
+        - Performance engine
+        - Video analyzer
+        - Discord assistant
+        - CI/CD / infrastructure
+        - Testing / tooling
+        - Architecture / refactoring
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective and context
+      description: Describe the work and why it is needed.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and implementation notes
+      description: Identify affected modules, interfaces, constraints and what is out of scope.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Define observable completion conditions.
+      placeholder: '- [ ] …
+
+        - [ ] …'
+    validations:
+      required: true
+  - type: textarea
+    id: testing
+    attributes:
+      label: Testing and validation
+      description: Unit, integration, regression, manual or reproducibility checks.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and risks
+      description: Link blocking issues, design decisions and compatibility concerns.
+  - type: textarea
+    id: references
+    attributes:
+      label: Additional context and references
+      description: Link related issues, discussions, documentation or other relevant public sources.
