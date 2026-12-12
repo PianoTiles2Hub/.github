@@ -1,0 +1,59 @@
+name: Documentation and wiki
+description: Suggest additions, corrections or improvements to guides and project documentation.
+title: '[Docs]: '
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: 'Use the data correction form for underlying structured game data errors.
+
+
+        Issues are public. Do not include credentials, private messages, personal data or proprietary game
+        files.'
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Documentation type
+      options:
+        - Wiki article
+        - Gameplay guide
+        - Community history
+        - Technical documentation
+        - Research write-up
+        - Competitive rules documentation
+        - Contribution guide
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page or topic
+      description: Existing URL / file path, or title of a proposed new page.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Missing or incorrect content
+      description: Explain what is unclear, missing or outdated.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Proposed content
+      description: Draft text, outline or specific changes.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and attribution
+      description: Link supporting evidence and credit contributors where applicable.
+  - type: textarea
+    id: references
+    attributes:
+      label: Additional context and references
+      description: Link related issues, discussions, documentation or other relevant public sources.
