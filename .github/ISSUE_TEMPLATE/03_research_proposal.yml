@@ -1,0 +1,75 @@
+name: Research proposal
+description: Propose a testable investigation into game mechanics or performance.
+title: '[Research]: '
+labels:
+  - research
+body:
+  - type: markdown
+    attributes:
+      value: 'State a specific question. Distinguish existing evidence from assumptions.
+
+
+        Issues are public. Do not include credentials, private messages, personal data or proprietary game
+        files.'
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Research topic
+      options:
+        - Acceleration / speed progression
+        - Frame rate / refresh rate / timing
+        - Score mapping / chart structure
+        - Game versions / mods
+        - Device performance / input
+        - Mechanical difficulty / rating
+        - Video analysis / measurement
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: What precisely do we want to establish?
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: Existing knowledge and evidence
+      description: Summarize what is known, with sources and related experiment IDs.
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: Describe the expected outcome and alternative explanations, if known.
+  - type: textarea
+    id: method
+    attributes:
+      label: Proposed methodology
+      description: Describe test conditions, independent and dependent variables, controls, repetitions and
+        measurement method.
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Resources and contributors needed
+      description: Devices, game builds, recordings, tools, volunteers and estimated effort.
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation and success criteria
+      description: What evidence would support or disprove the hypothesis? How will results be reproduced?
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations and confounding factors
+      description: Consider recording overhead, frame pacing, chart differences and measurement uncertainty.
+  - type: textarea
+    id: references
+    attributes:
+      label: Additional context and references
+      description: Link related issues, discussions, documentation or other relevant public sources.
