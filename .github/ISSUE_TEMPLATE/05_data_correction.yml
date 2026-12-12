@@ -1,0 +1,71 @@
+name: Game data correction
+description: Report missing or incorrect song, chart, version or timing data.
+title: '[Data]: '
+labels:
+  - data
+body:
+  - type: markdown
+    attributes:
+      value: 'Provide the precise record affected and evidence for the proposed correction.
+
+
+        Issues are public. Do not include credentials, private messages, personal data or proprietary game
+        files.'
+  - type: dropdown
+    id: data_type
+    attributes:
+      label: Data category
+      options:
+        - Song metadata
+        - Chart / tile sequence
+        - BPM / tempo / beats
+        - Score / loop mapping
+        - Acceleration / timing
+        - Game build / mod compatibility
+        - Historical record metadata
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Affected record
+      description: Song title and ID, chart revision, or other stable identifier.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Relevant game build / mod
+      description: Include platform and version if applicable.
+  - type: textarea
+    id: current
+    attributes:
+      label: Current or missing data
+      description: Quote the existing value or describe what is missing.
+    validations:
+      required: true
+  - type: textarea
+    id: corrected
+    attributes:
+      label: Proposed correction
+      description: Include exact values and units where appropriate.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Source, extraction method, permitted public references or reproducible observations.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Potential impact
+      description: Affected calculators, ratings, guides or historical records.
+  - type: textarea
+    id: references
+    attributes:
+      label: Additional context and references
+      description: Link related issues, discussions, documentation or other relevant public sources.
