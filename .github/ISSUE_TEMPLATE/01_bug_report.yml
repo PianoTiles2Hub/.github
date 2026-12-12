@@ -1,0 +1,81 @@
+name: Bug report
+description: Report broken functionality, incorrect calculations or unexpected behavior.
+title: '[Bug]: '
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: 'Search existing issues before reporting. For suspected security vulnerabilities, use a private
+        reporting channel instead.
+
+
+        Issues are public. Do not include credentials, private messages, personal data or proprietary game
+        files.'
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected component
+      options:
+        - Website / user interface
+        - Wiki / guides
+        - Speed calculator
+        - Rating engine
+        - Game data
+        - Profiles / submissions
+        - Rankings / competitions
+        - API / backend
+        - Discord assistant
+        - Video analyzer
+        - Other / unsure
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Describe what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe what should have happened.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include inputs and settings needed to reproduce the issue.
+      placeholder: '1. Open …
+
+        2. Select …
+
+        3. Enter …
+
+        4. Observe …'
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, OS, device and platform version or commit, if known.
+  - type: textarea
+    id: game_context
+    attributes:
+      label: Game and calculator inputs
+      description: 'If relevant: song / chart ID, game build, mod, score, mode, revives, predicted and observed
+        speed with units.'
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Attach screenshots, sanitized logs or links to public recordings.
+  - type: textarea
+    id: references
+    attributes:
+      label: Additional context and references
+      description: Link related issues, discussions, documentation or other relevant public sources.
